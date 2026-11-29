@@ -539,6 +539,7 @@ AI로 ‘도입 목적·대여·회수’ 같은 조사 항목을 잡는다. 다
 | 전공 맥락 | 수업에서 배운 용어와 관점이 정확히 반영됐는지 확인한다. |
 
 <img width="800" height="450" alt="week12-2-4" src="https://github.com/user-attachments/assets/a1fed76f-3de0-4539-906c-f4d1b492bf21" />
+
 ---
 
 
